@@ -1,0 +1,53 @@
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>صفحة تحميل عمل - استوديو فن</title>
+  <style>
+    :root{--accent:#d32f2f;--bg:#0f1720;--card:#0b1220;--muted:#9aa4b2}
+    body{font-family: "Segoe UI", Tahoma, Arial, sans-serif;background:linear-gradient(180deg,#071027 0%, #0f1720 100%);color:#fff;margin:0;padding:24px;}
+    .wrap{max-width:900px;margin:0 auto}
+    header{display:flex;align-items:center;gap:16px}
+    h1{margin:0;font-size:20px}
+    .card{background:rgba(255,255,255,0.02);padding:18px;border-radius:12px;margin-top:18px;box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+    .meta{color:var(--muted);font-size:14px;margin-top:6px}
+    audio{width:100%;margin-top:12px}
+    .download{display:inline-block;margin-top:12px;padding:10px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none}
+    .links{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+    .links a{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:8px;text-decoration:none;color:#fff;font-size:14px}
+    footer{margin-top:18px;color:var(--muted);font-size:13px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>استوديو فن — عملك جاهز</h1>
+        <div class="meta">مرحباً عميلنا العزيز، تفضّل السميع والتفاصيل.</div>
+      </div>
+    </header>
+
+    <div class="card">
+      <h2 id="track-title">Your Track Title</h2>
+      <div class="meta">نوع: تسجيل واستديو — جودة: استوديو</div>
+
+      <audio controls id="audio-player">
+        <source src="/audio/track.mp3" type="audio/mpeg">
+        المتصفح لا يدعم تشغيل الصوت.
+      </audio>
+
+      <a id="download-btn" class="download" href="/audio/track.mp3" download>تنزيل الملف</a>
+
+      <div class="links">
+        <a href="https://wa.me/967773359759" target="_blank">تواصل واتساب</a>
+      </div>
+    </div>
+
+    <footer>
+      <div>© 2025 استوديو فن. لجميع الحقوق محفوظة.</div>
+    </footer>
+  </div>
+</body>
+</html>
